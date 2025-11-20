@@ -1,0 +1,4 @@
+k8s-rag-chatbot/venv
+k8s-rag-chatbot/logs
+k8s-rag-chatbot/data
+k8s-rag-chatbot/.cache
